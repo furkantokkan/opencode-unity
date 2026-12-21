@@ -61,7 +61,7 @@
   },
   "devDependencies": {
     "@opencode-ai/plugin": "1.18.31",
-    "@types/node": "22.20.3",
-    "typescript": "7.0.2"
+    "@types/node": "22.20.8",
+    "typescript": "7.1.2"
   }
 }
